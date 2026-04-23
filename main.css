@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.container{
+    margin: 0 auto;
+}
+header{
+    position: sticky;
+    top: 0px;
+    background-color: rgb(37, 35, 35);
+    width: 100%;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px 10px;
+}
+.navbar nav ul{
+    list-style: none;
+    display: flex;
+}
+.navbar nav ul li a{
+    text-decoration: none;
+    color: white;
+    padding: 8px 15px;
+}
+.navbar .logo{
+    color: white;
+    font-size: 28px;
+}
+.active, .navbar nav ul li a:hover{
+    background-color: black;
+    color: white!important;
+    margin-left: 15px;
+    padding: 5px;
+}
+.container-2{
+    display: flex;
+    gap: 10px;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+.box-1{
+    background-color: #ddd;
+    padding: 20px;
+    width: 40%;
+    height: 300px;
+    
+}
+.p1{
+    font-size: 35px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+span{
+    font-size: 39px;
+}
+.box-2{
+    background-color: #444;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 60%;
+    height: 300px;
+}
+a {
+    list-style: none;
+    color: rgba(248, 200, 10, 0.877);
+    text-decoration: none;
+    display: flex;
+    justify-content: end;
+}
+.p{
+    margin-bottom: 50px;
+    word-spacing: 5px;
+    line-height: 22px;
+}
+.container-3{
+    max-width: 1000px;
+    display: flex;
+    gap: 10px;
+    margin: 30px auto;
+}
+.box-3{
+    background-color: white;
+    padding: 15px;
+}
+.box-4{
+    width: 80px;
+    height: 80px;
+    background-color: #333;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container-4{
+    max-width: 1000px;
+    display: flex;
+    margin: 30px auto;
+    gap: 10px;
+}
+.box-6{
+    border: 1px solid rgb(62, 55, 55);
+    height: 100px;
+    width: 215px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer{
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    height: 100px;
+    width: 100%;
+    align-items: center;
+}
